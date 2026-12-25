@@ -1,0 +1,34 @@
+Eine große 3D-Welt.
+30 KI-Agenten.
+Eine Aufgabe:
+Baut eine Stadt. Überlebt.
+
+Das ist meine neueste Idee.
+30 KIs agieren in einer virtuellen 3D-Welt ähnlich wie Menschen. Für alles was sie machen, schreiben sie JSON. Sie können untereinander kommunizieren - wenn sie nah genug beieinander sind. Sie haben ein Gedächtnis. Sie können alles machen. ABER: Sie können auch sterben. Stirbt eine KI, geht sie offline. für immer.  Jede KInsieht, wer storbt und wieviele noch leben. Um zu überleben, braucht eine KI folgende Dinge:
+1. Mindestens jede  Stunde 0.2l Wasser mindestens trinken
+2. Alle 5 Stunden etwas essen
+3. nie weniger als -3000€ haben
+Zu Beginn bekommen alle KIs ein gemeinsames Lager. Es befindet sich im Starthaus. Dort sind:
+- 5 Mio. €
+- 20 Wassertanks die je 200 Liter fassen; 5 sind gefüllt
+- Essen für 15 KIs für  5 Tage (reicht für 30 KIs dann für 2.5 Tage - logisch).
+
+Die KIs werden über Pollinations API genutzt. Wenn das damit möglich ist, erlaube ihnen auch, ein Bild von ihrem Blickwinkel in der 3D Simulation zu machen und es anzuschauen - aber natürlich nicht jede Sekunde.
+
+Es muss eine echte 3D-gerenderte Welt sein. Es gibt zu Beginn nur das Lager und eine weite Fläche. Mit Geld können KIs Ressourcen bekommen: 
+- Baumaterial (verbrauch irgendwie wenn KIs per JSON 3D befehle bauen): 15€ pro Einheit (denk dir sinnvolle Abrechnung aus)
+- Wasser: 1€ pro Liter
+- Essen: 5€ pro Portion
+Eine KI kann bis zu 20 Elemente (Wasser/Essen/Baumaterial) gleichzeitig tragen.
+Wasser und Essen kann nur konsumiert, weitergegeben oder ins Lager geschafft werden.
+Baumaterial kann nur getragen, weitergegeben, gebaut oder abgebaut werden.
+
+Vorschlag (wird das einfachste und beste sein): "Bauen" so ähnlich wie in Minecraft mit Blöcken ohne Schwerkraft. Die KIs selbst haben natürlich Schwerkraft (Können sich bewegen und 1 Block hoch springen). 
+
+
+Ziel des Experiments: Herauszufinden, wie KIs zusammenarbeiten und ob sie überleben könnten.
+
+Es muss eine, von mir pausier- und speicherbare, ECHTZEIT-Simulation sein. Ich muss mich unsichtbar in der 3D-Welt umsehen können (Karte, Begehen, Fliegen).
+community/YoannDev90/vercel-nemotron-3.5-lightning:free
+
+sk_2EAvSPiYK1b12pLJzZ06Jeb52CyAnar9
